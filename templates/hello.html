@@ -1,0 +1,21 @@
+ {% extends "base.html" %}
+ {% block title %} Hello {% endblock %}
+
+ {% block content %}    
+    {% if data.nombre == None and data.edad == None %}
+        <h1>No hay datos </h1>
+    {% elif data.edad == None %}
+        <h1>Hola {{data.nombre}}!</h1>
+    {% elif data.email == None %}
+        <h1>Hola {{data.nombre}} el doble de tu edad es: {{data.edad * 2}}</h1>
+    
+    {% else %}
+    <h2>Mis datos</h2>
+
+    <ul>
+        <li> Nombre: {{data.nombre}}</li>
+        <li> Edad: {{data.edad}}</li>
+        <li> Correo: {{data.email}}</li>
+    </ul>
+    {% endif %}
+ {% endblock %}

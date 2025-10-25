@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename = 'css/styles.css')}}">
+    <title> Mi página - {% block title %} {% endblock %}</title>
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="{{url_for('index')}}">Inicio</a></li>
+            <li><a href="{{url_for('hello')}}">Hello</a></li>
+            <li><a href="{{url_for('code', code = 'print(code)')}}">Inicio</a></li>
+        </ul>
+    </nav>
+
+    {% block content %}
+    
+    {% endblock %}
+
+    <script src="{{url_for('static', filename= 'js/main.js')}}"> </script>
+
+</body>
+</html>
