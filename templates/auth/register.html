@@ -1,0 +1,35 @@
+ {% extends "base.html" %}
+ {% block title %} Hello {% endblock %}
+
+ 
+ {% block content %}
+
+ <h1>Registro de usuarios</h1>
+
+ <form action="" method="post">
+    {{form.hidden_tag()}}
+    {{form.nombre.label}} {{form.nombre}}
+    {{form.password.label}} {{form.password}}
+    {{form.submit}}
+ </form>
+
+ <!--<form action="" method="post">
+
+    <label for="nombre_usaurio">Nombre de Usuario</label>
+    <input type="text" name="nombre_usaurio" id="nombre_usaurio" required>
+
+    
+
+    <label for="password">Contrasena</label>
+    <input type="password" name="password" id="password" required>
+
+    <button type="submit">Registrar</button>
+
+    
+ </form>
+-->
+ {% if error %}
+    <p style="color: red;">{{error}}</p>
+ {% endif %}
+ 
+ {% endblock %}
